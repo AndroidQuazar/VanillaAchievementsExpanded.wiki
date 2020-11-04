@@ -3,7 +3,9 @@
 Adding your own Trackers takes this mod up to a whole new level. You can track whatever you want allowing you to come up with wacky and new achievements to match your mod. There is a lot going on behind the scenes and it can be a bit overwhelming if you're not great with inheritance.
 
 ## Getting Started
-If you plan on adding onto Achievements Expanded with your own trackers, first you have to reference the proper assembly file. You can download or clone the repository and reference the .dll there, or you can pull Vanilla Achievements Expanded off nuget. You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. So make sure you turn Copy Local to true in your references. You can find this by going into your project in Visual Studio, go to References -> AchievementsExpanded -> right click and select Properties -> set Copy Local to true. If you don't, your mod will need a hard dependency on this mod.
+If you plan on adding onto Achievements Expanded with your own trackers, first you have to reference the proper assembly file. You can download or clone the repository and reference the .dll there, or you can pull Vanilla Achievements Expanded off nuget. I recommend you use nuget as it will be a lot easier to keep up to date with future updates. Google how to download nuget packages if you don't know how, it's easy.
+
+You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. So make sure you turn Copy Local to true in your references. It should be true by default.
 
 There are multiple Tracker base classes however the variations are to allow for multiple Types used in the event trigger. (0 passed in up to 3)
 I highly recommend at the very least looking at `TrackerBase` to get a better understanding of what each Tracker will implement. Each additional Tracker class just expands on how many arguments can be passed into `Trigger`, and that class is well documented.
