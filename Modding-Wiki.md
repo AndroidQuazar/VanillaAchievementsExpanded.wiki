@@ -1,5 +1,5 @@
 # Modding with Vanilla Achievements Expanded  
-If you are looking to add your own achievements for some mod you made, it's a pretty simple process. There is really only 1 restriction you as a modder will have and that is your knowledge of C#. If you don't know C# and only wish to make additional achievements via XML, you will be restricted to the various Trackers and reward categories I have made. If you do know C# or are willing to learn, then you are free to create whatever trackers you'd like. Both are listed in down below.
+If you are looking to add your own achievements for some mod you made, it's a pretty simple process. There is really only 1 restriction you as a modder will have and that is your knowledge of C#. If you don't know C# and only wish to make additional achievements via XML, you will be restricted to the various Trackers and reward categories I have made. If you do know C# or are willing to learn, then you are free to create whatever trackers and rewards you'd like. Both are listed down below.
 
 
 ## XML
