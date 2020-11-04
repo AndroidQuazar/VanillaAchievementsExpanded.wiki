@@ -65,4 +65,4 @@ And that's it. The trackers can seem intimidating but it's a very simple process
 It's important you follow the same pattern of what I wrote for the Trackers unless you know what you're doing, otherwise you could easily ruin performance. The AchievementCards and associated Trackers are generated and stored in a very specific way so that performance is optimal. I put documentation in for many of the classes so feel free to take a look to see what is available. AchievementHarmony is a good place to start for examples of PatchMethods.
 
 
-** If you have additional questions or need help because I didn't explain it well enough, drop by the Vanilla Expanded, RimWorld, or Starflight Creative discord server and ping me. I hang out in those 3 and am open to any questions.
+** If you have additional questions or need help because I didn't explain it well enough, drop by the Vanilla Expanded, RimWorld, or Starflight Creative discord server and ping me. I hang out in those 3 and am open to any questions. **
