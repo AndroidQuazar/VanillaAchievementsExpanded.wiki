@@ -67,5 +67,4 @@ Sort of like a new ResearchTabDef, except this is much more straight forward. Ju
 ```
 I recommend creating your own AchievementTab if you plan to add a lot of achievements, or if you have multiple mods you want categorized under a specific tab.
 
-
-Tutorial on Trackers and creating your own (Requires C#)
+[Trackers and Rewards C# Walkthrough](https://github.com/AndroidQuazar/VanillaAchievementsExpanded/wiki/Trackers-and-Rewards-(Walkthrough))
