@@ -61,10 +61,15 @@ public static void KillPawn(DamageInfo? dinfo, Pawn __instance, Hediff exactCulp
 ```
 - You then check inside your `Trigger` event and determine whether the card should unlock. For example in the KillTracker I have a counter that increments if the `PawnKindDef` or `ThingDef` (race) matches what was inputted on the achievement card (defined in AchievementDef remember?), the faction list is empty or contains the faction of the pawn being killed, the instigator faction list is empty or contains the faction of the instigator (what's killing this pawn). If these are satisfied it will count up. When the total count matches the count inputted into the achievement card, that card will unlock.
 
+## Unlocking on Startup  
+When loading a preexisting save, there are some trackers that can be checked to unlock some cards under certain conditions. One example would be a player adding Achievements to a preexisting save when they already have more than 18 colonists. Rather than having to wait till the event triggers for a colonist joining the colony, this property will be called when the game first loads where you can determine if this card should be unlocked. This should only be done for trackers that can be determined rather easily such as `RaceDefTracker` (since you can just loop through all colony pawns and count that way).  
+
+The getter property you can override for this check is `UnlockOnStartup`
+
 And that's it. The trackers can seem intimidating but it's a very simple process and once you get your first one down the rest are easy. The same process is true for AttachToLongTick other than that you'll just call Trigger (or whatever other method you wanna call I suppose) which means you'll just check some condition or stat every 2000 ticks. Useful for say tracking total items in the colony, wealth, time, etc.
 
 ## Performance
 It's important you follow the same pattern of what I wrote for the Trackers unless you know what you're doing, otherwise you could easily ruin performance. The AchievementCards and associated Trackers are generated and stored in a very specific way so that performance is optimal. I put documentation in for many of the classes so feel free to take a look to see what is available. AchievementHarmony is a good place to start for examples of PatchMethods.
 
 
-**If you have additional questions or need help because I didn't explain it well enough, drop by the Vanilla Expanded, RimWorld, or Starflight Creative discord server and ping me. I hang out in those 3 and am open to any questions.**
+**If you have additional questions or need help because I didn't explain it well enough, drop by the Vanilla Expanded, RimWorld, or Starflight Creative discord servers and ping me. I hang out in those 3 and am open to any questions.**
