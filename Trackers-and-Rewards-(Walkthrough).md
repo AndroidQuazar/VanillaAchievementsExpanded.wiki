@@ -5,7 +5,10 @@ Adding your own Trackers takes this mod up to a whole new level. You can track w
 ## Getting Started
 If you plan on adding onto Achievements Expanded with your own trackers, first you have to reference the proper assembly file. You can download or clone the repository and reference the .dll there, or you can pull Vanilla Achievements Expanded off nuget. I recommend you use nuget as it will be a lot easier to keep up to date with future updates. Google how to download nuget packages if you don't know how, it's easy.
 
-You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. So make sure you turn Copy Local to true in your references. It should be true by default.
+You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. Don't worry, Unity will prevent duplicate assembly files from being loaded and I have an additional patch in place to prevent multiple Tracker types being registered from this mod. So make sure you have **CopyLocal** set to true in your references. It should be true by default. 
+
+I'll reiterate this point just in case you glanced over it...  
+**Not including the AchievementsExpanded.dll inside your Assemblies folder will put a hard dependency on your mod to Achievements Expanded.**  
 
 There are multiple Tracker base classes however the variations are to allow for multiple Types used in the event trigger. (0 passed in up to 3)
 I highly recommend at the very least looking at `TrackerBase` to get a better understanding of what each Tracker will implement. Each additional Tracker class just expands on how many arguments can be passed into `Trigger`, and that class is well documented.
@@ -14,7 +17,7 @@ I highly recommend at the very least looking at `TrackerBase` to get a better un
 Each tracker will either need a harmony patch specified or an `AttachToLongTick` Func.
 
 **Implementing harmony patch in Tracker:**  
-You could do this separate to the Tracker but it was just a lot easier for me to handle it this way.
+You could do this separate to the Tracker but it was just a lot easier for me to handle it this way since it helps me keep track what tracker the patch comes from.  
 `MethodHook` is the original method to be patched, `PatchMethod` is your method the harmony patch will point to, and `PatchType` is the harmony patch type that will be applied. For example...
 
 ```csharp
