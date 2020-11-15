@@ -193,11 +193,11 @@ Dictionary example for `kindDefs`, same logic applies to `raceDefs`.
     </lie>
 </kindDefs>
 ```
-This translates to "Have 5 Pigs and/or 5 Geese."  
 If `requireAll` is set to true, all PawnKindDefs specified must reach their count in order for this achievement to be unlocked. 
-> "Have 5 Pigs and 5 Geese" 
-If `requireAll` is set to false, any PawnKindDef reaching their count will unlock this achievement.  
-> "Have 5 Pigs or 5 Geese."
+>"Have 5 Pigs and 5 Geese"  
+
+If `requireAll` is set to false, any PawnKindDef reaching their count will unlock this achievement.   
+>"Have 5 Pigs or 5 Geese."  
 
 ## RecordEventTracker
 **Fields**  
