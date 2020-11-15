@@ -26,7 +26,7 @@ The XML side of things is very straight forward, all you need is an AchievementD
 This is what the general AchievementDef looks like. It has your generic def, label, and description that accompanies every RimWorld Def, as well as 3 additional fields that you must include.
 
 ### tracker
-This one right here is by far the most important one. Without this, your save won't even load up. The game needs to know what Tracker you are using, and what that class is. For a list of Trackers you can use, either look at the source code under _Source/AchievementsExpanded/AchievementsExpanded/Tracker_ or look at some examples in the various xml files of the AchievementDefs provided from this mod. 
+This one right here is by far the most important one. Without this, your save won't even load up. The game needs to know what Tracker you are using, and what that class is. For a list of Trackers you can use, either look at the source code under _Source/AchievementsExpanded/AchievementsExpanded/Tracker_, look at some examples in the various xml files of the AchievementDefs provided from this mod, or read the list [here](https://github.com/AndroidQuazar/VanillaAchievementsExpanded/wiki/Available-Trackers-for-XML). 
 
 Each tracker will have its own fields to fill out. This is because each tracker is looking at different things to determine whether it will unlock, count up, or do nothing, so it helps to at least understand a little C# if you want to take a deeper look on what fields you can opt out of, and what that will do to determining if it will unlock. For example on some trackers if you don't put in a def it will count up / unlock for _any_ def. 
 
