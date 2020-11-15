@@ -5,7 +5,7 @@ Adding your own Trackers takes this mod up to a whole new level. You can track w
 ## Getting Started
 If you plan on adding onto Achievements Expanded with your own trackers, first you have to reference the proper assembly file. You can download or clone the repository and reference the .dll there, or you can pull Vanilla Achievements Expanded off nuget. I recommend you use nuget as it will be a lot easier to keep up to date with future updates. Google how to download nuget packages if you don't know how, it's easy.
 
-You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. Don't worry, Unity will prevent duplicate assembly files from being loaded and I have an additional patch in place to prevent multiple Tracker types being registered from this mod. So make sure you have **CopyLocal** set to true in your references. It should be true by default. 
+You will need to include AchievementsExpanded.dll inside your Assemblies folder if you don't want to have a hard dependency. Don't worry, Mono will prevent duplicate assembly files from being loaded and I have an additional patch in place to prevent multiple Tracker types being registered from this mod. So make sure you have **CopyLocal** set to true in your references. It should be true by default. 
 
 I'll reiterate this point just in case you glanced over it...  
 **Not including the AchievementsExpanded.dll inside your Assemblies folder will put a hard dependency on your mod to Achievements Expanded.**  
