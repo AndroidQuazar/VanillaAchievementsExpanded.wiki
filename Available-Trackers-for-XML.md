@@ -169,24 +169,35 @@ Use `mood` to determine whether you want to track having _less than, equal to, o
 If `def` is null, any QuestScriptDef will be counted.  
 `outcome` is not optional and must be included. It must also match directly to the quest's outcome in order to be counted.  
 
-## RaceDefTracker  
-`kindDefs` the PawnKindDefs being tracked.  
+## RaceDefTracker and KindDefTracker
+`raceDefs` the ThingDefs (race of the Pawn) being tracked. (Exclusive to RaceDefTracker)
+`kindDefs` the PawnKindDefs being tracked.  (Exclusive to KindDefTracker)
 `requireAll` (true / false) whether all PawnKindDefs in `kindDefs` are required or if only one in the Dictionary must be satisfied for this achievement to be unlocked.  
 
 **Additional Notes**  
-`kindDefs` is not optional and must be included. `kindDefs` is a Dictionary and has 2 entries.  
-eg.  
+`raceDefs` is not optional and must be included if using RaceDefTracker. `raceDefs` is a Dictionary and has 2 entries.
+`kindDefs` is not optional and must be included if using KindDeftracker. `kindDefs` is a Dictionary and has 2 entries.
+These trackers are similar in nature and just track a Pawn joining the colony in 2 different ways. Some pawns have multiple PawnKinds
+and thus it is easier to track the race (like humans).
+
+Dictionary example for `kindDefs`, same logic applies to `raceDefs`.
 ```xml
 <kindDefs>
     <li>
         <key>Pig</key>
         <value>5</value>
     </li>
+    <li>
+        <key>Goose</key>
+        <value>5</value>
+    </lie>
 </kindDefs>
 ```
-This translates to "Have 5 Pigs"  
-If `requireAll` is set to true, all PawnKindDefs specified must reach their count in order for this achievement to be unlocked.  
+This translates to "Have 5 Pigs and/or 5 Geese."  
+If `requireAll` is set to true, all PawnKindDefs specified must reach their count in order for this achievement to be unlocked. 
+> "Have 5 Pigs and 5 Geese" 
 If `requireAll` is set to false, any PawnKindDef reaching their count will unlock this achievement.  
+> "Have 5 Pigs or 5 Geese."
 
 ## RecordEventTracker
 **Fields**  
