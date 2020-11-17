@@ -1,13 +1,10 @@
 # Modding with Vanilla Achievements Expanded  
 If you are looking to add your own achievements for some mod you made, it's a pretty simple process. 
 
-First, **if you want to make Achievements for your mod without a hard dependency**, you can either...
+**Note**  
+If you're only using AchievementsExpanded trackers, and not making your own custom ones, all you have to do is make the proper AchievementDefs. You don't need to patch them in either. Just put them in Defs and if AchievementsExpanded is loaded it will generate the cards for your achievements. 
 
-Download off nuget or grab the .dll off master branch and include it in your Assemblies folder. I'll be sure to message you guys if there are any serious updates so you can update in time as well. This is so you don't have broken references if a player loads your mod without Vanilla Achievements Expanded. 
-
-Or you can use PatchOperations to add the achievement defs only if AchievementsExpanded is loaded as well. 
-
-Just make sure you let your users know that this mod should be loaded before your mod if they do decide to use Achievements Expanded. If you do not have the .dll in your mod and you don't use PatchOperations to add the defs conditionally, your users will have to have Vanilla Achievements Expanded in the mod list.
+If you do plan to create your own trackers, there is a slightly more involved process you'll need to follow to make sure your mod can run without the player also having AchievementsExpanded. More info is provided on the Trackers documentation [here](https://github.com/AndroidQuazar/VanillaAchievementsExpanded/wiki/Trackers-and-Rewards-(Walkthrough))
 
 There is really only 1 restriction you as a modder will have and that is your knowledge of C#. If you don't know C# and only wish to make additional achievements via XML, you will be restricted to the various Trackers and reward categories I have made. If you do know C# or are willing to learn, then you are free to create whatever trackers and rewards you'd like. Both are listed down below.
 
