@@ -7,7 +7,7 @@ Download off nuget or grab the .dll off master branch and include it in your Ass
 
 Or you can use PatchOperations to add the achievement defs only if AchievementsExpanded is loaded as well. 
 
-Just make sure you let your users know that this mod should be loaded before your mod if they do decide to use Achievements Expanded. If you do not have the .dll in your mod, your users will have to have Vanilla Achievements Expanded in the mod list.
+Just make sure you let your users know that this mod should be loaded before your mod if they do decide to use Achievements Expanded. If you do not have the .dll in your mod and you don't use PatchOperations to add the defs conditionally, your users will have to have Vanilla Achievements Expanded in the mod list.
 
 There is really only 1 restriction you as a modder will have and that is your knowledge of C#. If you don't know C# and only wish to make additional achievements via XML, you will be restricted to the various Trackers and reward categories I have made. If you do know C# or are willing to learn, then you are free to create whatever trackers and rewards you'd like. Both are listed down below.
 
